@@ -1,0 +1,44 @@
+.dashboard {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  background: #1a1a2e;
+}
+
+.dashboard-content {
+  display: flex;
+  flex: 1;
+}
+
+/* Pages */
+.homepage,
+.favorites,
+.watchlater {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  padding: 24px;
+  overflow-y: auto;
+}
+
+.homepage h1,
+.favorites h1,
+.watchlater h1 {
+  color: #ffffff;
+  font-size: 24px;
+  margin: 0 0 16px;
+}
+
+.movies-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  padding: 16px 0;
+  margin: 0;
+  list-style: none;
+}
+
+.load-more {
+  align-self: center;
+  margin: 16px 0;
+}

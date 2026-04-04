@@ -1,0 +1,13 @@
+/* Activity */
+.activity-item {
+  display: flex;
+  align-items: center;
+  padding: 8px 0;
+  color: rgba(255, 255, 255, 0.7);
+  font-size: 13px;
+  list-style: none;
+}
+
+.activity-item p {
+  margin: 0;
+}

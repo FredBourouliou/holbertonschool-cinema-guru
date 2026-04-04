@@ -1,0 +1,112 @@
+/* Input */
+.input-container {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.input-container label {
+  color: #ffffff;
+  font-size: 14px;
+}
+
+.input-wrapper {
+  display: flex;
+  align-items: center;
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 4px;
+  padding: 0 10px;
+}
+
+.input-wrapper .input-icon {
+  color: #ffffff;
+  margin-right: 8px;
+  font-size: 14px;
+}
+
+.input-wrapper input {
+  background: transparent;
+  border: none;
+  outline: none;
+  color: #ffffff;
+  padding: 8px 0;
+  width: 100%;
+  font-size: 14px;
+}
+
+.input-wrapper input::placeholder {
+  color: rgba(255, 255, 255, 0.5);
+}
+
+/* SelectInput */
+.select-container {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.select-container label {
+  color: #ffffff;
+  font-size: 14px;
+}
+
+.select-container select {
+  background: rgba(255, 255, 255, 0.1);
+  border: none;
+  outline: none;
+  color: #ffffff;
+  padding: 8px 10px;
+  border-radius: 4px;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.select-container select option {
+  background: #1a1a2e;
+  color: #ffffff;
+}
+
+/* Button */
+.button {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: #54106e;
+  color: #ffffff;
+  border: none;
+  border-radius: 4px;
+  padding: 8px 16px;
+  font-size: 14px;
+  cursor: pointer;
+  transition: opacity 0.2s;
+}
+
+.button:hover {
+  opacity: 0.8;
+}
+
+.button .button-icon {
+  font-size: 14px;
+}
+
+/* SearchBar */
+.search-bar {
+  display: flex;
+  align-items: center;
+  width: 100%;
+}
+
+.search-bar input {
+  background: rgba(255, 255, 255, 0.1);
+  border: none;
+  outline: none;
+  color: #ffffff;
+  padding: 8px 12px;
+  border-radius: 4px;
+  font-size: 14px;
+  width: 100%;
+}
+
+.search-bar input::placeholder {
+  color: rgba(255, 255, 255, 0.5);
+}
